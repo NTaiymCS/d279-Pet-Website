@@ -1,0 +1,257 @@
+/* ---------- General ---------- */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: white;
+    color: #676767;
+}
+
+/* ---------- Header ---------- */
+
+header {
+    background-color: #003B6D;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.header-logo {
+    width: 90px;
+    margin-right: 20px;
+}
+
+.header-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 48px;
+}
+
+.header-text p {
+    margin: 8px 0 0;
+    font-size: 20px;
+}
+
+/* ---------- Navigation ---------- */
+
+nav {
+    background-color: #6699CC;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    padding: 8px 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Current Page */
+
+nav a.active {
+    background-color: #003B6D;
+    color: white;
+    border-radius: 4px;
+}
+
+/* ---------- Main ---------- */
+
+main {
+    width: 80%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+h2,
+h3 {
+    color: #003B6D;
+}
+
+p,
+li {
+    line-height: 1.6;
+}
+
+/* ---------- Two Column Layout ---------- */
+
+.page-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.text {
+    flex: 1;
+}
+
+.image {
+    width: 275px;
+}
+
+.page-image {
+    width: 100%;
+    border: 2px solid #BDBDBD;
+    border-radius: 5px;
+}
+
+/* ---------- Lists ---------- */
+
+ul {
+    margin-left: 20px;
+}
+
+/* ---------- Pet Resource Boxes ---------- */
+
+.pet-box {
+    border: 1px solid #BDBDBD;
+    background-color: #f5f5f5;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.pet-box h3 {
+    margin-top: 0;
+}
+
+/* ---------- Forms ---------- */
+
+form {
+    width: 70%;
+}
+
+label {
+    display: block;
+    margin-top: 15px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+    border: 1px solid #BDBDBD;
+    box-sizing: border-box;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input[type="submit"] {
+    background-color: #003B6D;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+input[type="submit"]:hover {
+    background-color: #6699CC;
+}
+
+/* ---------- Links ---------- */
+
+a {
+    color: #003B6D;
+}
+
+/* ---------- Footer ---------- */
+
+footer {
+    background-color: #BDBDBD;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+.footer-image {
+    width: 90px;
+    display: block;
+    margin: 10px auto 0;
+}
+
+/* ---------- Responsive ---------- */
+
+@media (max-width: 900px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .header-logo {
+        margin: 0 0 15px 0;
+    }
+
+    .header-text h1 {
+        font-size: 36px;
+    }
+
+    .header-text p {
+        font-size: 18px;
+    }
+
+    .page-content {
+        flex-direction: column;
+    }
+
+    .image {
+        width: 100%;
+        text-align: center;
+    }
+
+    .page-image {
+        width: 80%;
+    }
+
+    form {
+        width: 100%;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+    }
+}
+/* Search Bar */
+
+.search-bar {
+    display: inline-block;
+    margin-left: 25px;
+}
+
+.search-bar input {
+    width: 150px;
+    padding: 6px;
+    border: 1px solid #BDBDBD;
+    border-radius: 4px;
+}
+
+.search-bar button {
+    padding: 6px 12px;
+    background-color: #003B6D;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.search-bar button:hover {
+    background-color: #00264d;
+}

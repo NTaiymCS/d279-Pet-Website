@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Request a Consultation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+<header>
+
+    <img src="img/petshoplogo.png" alt="Logo" class="header-logo">
+
+    <div class="header-text">
+        <h1>Paradigm Pet Professionals</h1>
+        <p>Evidence-based pet care advice for every pet lover</p>
+    </div>
+
+</header>
+
+<nav>
+    <a href="index.html">Home</a>
+    <a href="dogs.html">Dogs</a>
+    <a href="cats.html">Cats</a>
+    <a href="bird.html">Birds</a>
+    <a href="fish.html">Fish</a>
+    <a href="small-animals.html">Small Animals</a>
+    <a href="consultation.html" class="active">Consultation</a>
+	<form class="search-bar">
+    <input type="text" placeholder="Search">
+    <button type="submit">Search</button>
+</form>
+</nav>
+
+<main>
+
+    <h2>Request a Consultation</h2>
+
+    <p>
+        Please complete the form below to request a consultation with one of our Pexperts. We will contact you within 48 hours.
+    </p>
+
+    <form>
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone" required>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" name="email" required>
+
+        <label for="timezone">Time Zone</label>
+        <select id="timezone" name="timezone" required>
+            <option value="">Select One</option>
+            <option>Eastern</option>
+            <option>Central</option>
+            <option>Mountain</option>
+            <option>Pacific</option>
+        </select>
+
+        <label for="petname">Pet Name</label>
+        <input type="text" id="petname" name="petname" required>
+
+        <label for="pettype">Pet Type</label>
+        <select id="pettype" name="pettype" required>
+            <option value="">Select One</option>
+            <option>Dog</option>
+            <option>Cat</option>
+            <option>Bird</option>
+            <option>Fish</option>
+            <option>Small Animal</option>
+        </select>
+
+        <label for="petage">Pet Age</label>
+        <input type="text" id="petage" name="petage" required>
+
+        <label for="questions">Questions or Concerns</label>
+        <textarea id="questions" name="questions" rows="5"></textarea>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+</main>
+
+<footer>
+
+    <p>Paradigm Pet Professionals</p>
+
+    <img src="img/Company_name.png"
+         alt="Paradigm Pet Professionals"
+         class="footer-image">
+
+</footer>
+
+</body>
+
+</html>
