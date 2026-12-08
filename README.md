@@ -1,27 +1,24 @@
 # Paradigm Pet Professionals
 
-A multi-page pet care website created as part of my Bachelor’s degree in Software Engineering at Western Governors University.
+A multi-page pet-care website with information for people researching care for dogs, cats, birds, fish, and small animals.
 
-## Overview
+## Pages and features
 
-The website provides pet care information for dogs, cats, birds, fish, and small animals. It also includes a consultation page and navigation across the different sections of the site.
+- Home page with site navigation
+- Separate pet information pages
+- Small-animal information
+- Consultation form layout
+- Shared styles and image assets
 
 ## Technologies
 
 - HTML5
 - CSS3
-- Responsive page structure
 - Forms and navigation
+- Responsive page structure
 
-## What I Worked On
+## Run locally
 
-- Built a multi-page website
-- Created navigation between pages
-- Organized pet-care content into separate sections
-- Added images and accessibility-focused alt text
-- Created a consultation form
-- Styled the pages with a shared CSS stylesheet
+Open `index.html` in a browser. Keep the HTML pages, `styles.css`, and the `img` folder together so the images and styles load correctly.
 
-## School Project
-
-Western Governors University — Software Engineering
+The consultation form is a front-end form layout; this repository does not include a server that receives submissions.
